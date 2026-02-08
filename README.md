@@ -11,7 +11,7 @@ The model is trained on a small dataset, converts text into numeric vectors usin
 
 -------------------------------------------------------------------
 
-<img width="6500" height="4000" alt="ArchitectureWhite" src="https://github.com/user-attachments/assets/d8b4065e-ec4d-4d6c-9a1d-bb988622ae2d" />
+<img width="6500" height="4000" alt="ArchitectureWhite" src="https://github.com/user-attachments/assets/be57c878-b9e6-4491-ae6d-61acb83b9ba6" />
 
 -------------------------------------------------------------------
 # Running Instructions
